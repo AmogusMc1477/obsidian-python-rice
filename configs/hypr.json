@@ -1,0 +1,121 @@
+{
+  "anim": {
+    "configNotificationOpenClose": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "horizontalViewMovement": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "overviewOpenClose": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "screenshotUiOpen": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "windowClose": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "windowMovement": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "windowOpen": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "windowResize": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    },
+    "workspaceSwitch": {
+      "curve": "ease-out-cubic",
+      "dampingRatio": 1,
+      "durationMs": 250,
+      "epsilon": 0.0001,
+      "mode": "default",
+      "stiffness": 800
+    }
+  },
+  "animationSlowdown": 1,
+  "appearance": {
+    "activeBorder": "#e0563b",
+    "activeOpacity": 1,
+    "animations": true,
+    "borderFollowsPalette": true,
+    "borderSize": 4,
+    "gapsIn": 16,
+    "gapsOut": 16,
+    "inactiveBorder": "#313a4d",
+    "inactiveOpacity": 1,
+    "rounding": 8,
+    "shadowColor": "#000000",
+    "shadowEnabled": true,
+    "shadowOffsetX": 0,
+    "shadowOffsetY": 5,
+    "shadowRange": 45,
+    "shadowSpread": 0
+  },
+  "backdropColor": "",
+  "backgroundColor": "",
+  "borderGradient": false,
+  "cursor": {
+    "hideOnKeyPress": false,
+    "inactiveTimeout": 0,
+    "size": 24,
+    "theme": "Bibata-Modern-Classic"
+  },
+  "frame": "border",
+  "gradientAngle": 180,
+  "gradientFrom": "#e0563b",
+  "gradientRelativeTo": "window",
+  "gradientTo": "#9b3226",
+  "overviewZoom": 0.5,
+  "tabIndicatorHideSingle": true,
+  "tabIndicatorWidth": 4,
+  "urgentColor": "#9b0000",
+  "windows": {
+    "tameMaximizeOnOpen": false
+  },
+  "workspaceShadow": true,
+  "workspaceShadowColor": "",
+  "workspaceShadowOffsetY": 10,
+  "workspaceShadowSoftness": 40,
+  "workspaceShadowSpread": 10
+}
