@@ -1,8 +1,8 @@
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
-    "type": "kitty-direct",
-    "source": "~/.local/share/ryoku/assets/brand/fastfetch-emblem.png",
+    "type": "file",
+    "source": "/home/amogusmc/.config/fastfetch/ryoku-logo.txt",
     "width": 28,
     "height": 14,
     "padding": {

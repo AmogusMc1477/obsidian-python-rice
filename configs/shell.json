@@ -130,7 +130,8 @@
       "md.obsidian.Obsidian",
       "dev.vencord.Vesktop",
       "com.valvesoftware.Steam",
-      "org.prismlauncher.PrismLauncher"
+      "org.prismlauncher.PrismLauncher",
+      "org.gnome.Boxes"
     ],
     "pinnedConfigured": true,
     "shadow": true,
@@ -2872,26 +2873,18 @@
       "avatarPath": "/var/lib/AccountsService/icons/amogusmc",
       "language": "ru",
       "location": {
-        "asn": "AS25513",
-        "city": "Podolsk",
+        "city": "Moscow",
         "country_code": "RU",
-        "country_name": "Russia",
-        "currency": "RUB",
-        "ip": "46.138.144.72",
-        "languages": "ru,tt,xal,cau,ady,kv,ce,tyv,cv,udm,tut,mns,bua,myv,mdf,chm,ba,inh,kbd,krc,av,sah,nog",
-        "latitude": 55.42419,
-        "longitude": 37.55472,
-        "org": "PJSC Moscow city telephone network",
-        "postal": "142105",
-        "region": "Moscow Oblast",
-        "region_code": "MOS",
-        "source": "ipapi.co",
+        "country_name": "Russian Federation",
+        "latitude": 55.75583,
+        "longitude": 37.61778,
+        "region": "Moskva",
+        "source": "manual",
         "timezone": "Europe/Moscow",
-        "updated_at": 1797515515,
-        "utc_offset": "+0300"
+        "updated_at": 1797699654
       },
       "muteSfx": false,
-      "quickactions": true,
+      "quickactions": false,
       "screenshotCaptureOnRelease": false,
       "settingsSeparateWindow": false,
       "sfxVolume": 100,
@@ -2904,6 +2897,16 @@
       "smartRanking": true,
       "terminalCommand": "kitty -e",
       "width": 600
+    },
+    "notifications": {
+      "dnd": false,
+      "horizontalPosition": 88,
+      "position": "top right",
+      "rightClickClose": true,
+      "showEmptyGraphic": true,
+      "sound": true,
+      "soundFile": "/home/amogusmc/.config/quickshell/shell/modules/bar/barstyles/python/assets/sounds/notifications/Botanica.wav",
+      "verticalPosition": 15
     },
     "theme": {
       "activePreset": "Obsidian",
