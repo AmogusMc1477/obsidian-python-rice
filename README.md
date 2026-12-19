@@ -5,7 +5,7 @@
 ## Установка райса
 
 ```bash
-ryoku-hub rice import https://github.com
+ryoku-hub rice import https://github.com/AmogusMc1477/obsidian-python-rice
 ryoku-hub rice apply obsidian-python
 ```
 
