@@ -45,7 +45,7 @@
   "bloom": 0.6,
   "color": "",
   "color2": "",
-  "enabled": false,
+  "enabled": true,
   "extras": [],
   "fps": 60,
   "gain": 1,

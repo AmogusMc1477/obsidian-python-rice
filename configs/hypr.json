@@ -96,7 +96,7 @@
   "backgroundColor": "",
   "borderGradient": false,
   "cursor": {
-    "hideOnKeyPress": false,
+    "hideOnKeyPress": true,
     "inactiveTimeout": 0,
     "size": 24,
     "theme": "Bibata-Modern-Classic"

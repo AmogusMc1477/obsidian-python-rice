@@ -1,12 +1,4 @@
 {
-  "ask": {
-    "bubble": {
-      "enabled": false,
-      "screen": "",
-      "x": 0.94,
-      "y": 0.68
-    }
-  },
   "barStyle": "python",
   "bars": {
     "bottom_bar": {
@@ -64,37 +56,17 @@
       }
     }
   },
-  "batteryAlerts": {
-    "criticalEnabled": true,
-    "criticalPercent": 10,
-    "enabled": true,
-    "warningEnabled": true,
-    "warningPercent": 25
-  },
-  "clipboard": {
-    "bottomPercent": 0,
-    "cardRadius": 9,
-    "heightPercent": 42,
-    "paneRadius": 12,
-    "panelRadius": 18,
-    "pruneWeekly": false,
-    "widthPercent": 65
-  },
   "controls": {
     "edgeGap": 12,
     "hidden": [],
-    "position": "top-left",
+    "position": "top-right",
     "sections": [
-      {
-        "id": "vitals",
-        "visible": true
-      },
       {
         "id": "connections",
         "visible": true
       },
       {
-        "id": "powerProfile",
+        "id": "levels",
         "visible": true
       },
       {
@@ -102,7 +74,11 @@
         "visible": false
       },
       {
-        "id": "levels",
+        "id": "powerProfile",
+        "visible": true
+      },
+      {
+        "id": "vitals",
         "visible": true
       },
       {
@@ -125,25 +101,38 @@
     "pinned": [
       "kitty",
       "org.mozilla.firefox",
-      "org.vinegarhq.Sober",
+      "org.vinegarhq.sober",
       "org.neovim.nvim",
-      "md.obsidian.Obsidian",
-      "dev.vencord.Vesktop",
-      "com.valvesoftware.Steam",
-      "org.prismlauncher.PrismLauncher",
-      "org.gnome.Boxes"
+      "md.obsidian.obsidian",
+      "vesktop",
+      "com.valvesoftware.steam",
+      "ryovm",
+      "org.prismlauncher.prismlauncher",
+      "org.gnome.boxes",
+      "waydroid"
     ],
     "pinnedConfigured": true,
+    "python": {
+      "autohideTimeout": 1000,
+      "cascadeScale": false,
+      "enableScrolling": false,
+      "exclusive": false,
+      "floating": false,
+      "hoverScale": 120,
+      "onTop": true,
+      "opacity": 100,
+      "overrideBoundsCorrection": false,
+      "smartAutohide": true,
+      "visibleElements": 7
+    },
     "shadow": true,
+    "size": 44,
     "style": "ledger"
   },
   "fontFamily": "JetBrainsMono Nerd Font Mono",
   "fontScale": 1.3,
   "fontSize": 11,
   "frameBars": {
-    "dock": {
-      "pinned": []
-    },
     "menus": {
       "theme": {
         "anchor": "right",
@@ -236,19 +225,21 @@
     "gridStep": 48,
     "guideGrid": true,
     "mass": 1,
-    "radius": 14,
     "scale": 1,
     "snap": true,
     "snapGrid": 24,
     "snapReach": 9,
     "spring": 3.2,
+    "voiceAlign": "left",
     "voiceAvatarSize": 52,
     "voiceAvatars": 8,
     "voiceBgOpacity": 0.72,
     "voiceControls": true,
     "voiceDim": true,
     "voiceDimOpacity": 0.5,
-    "voiceNames": true
+    "voiceNameChars": 12,
+    "voiceNames": true,
+    "voiceVertical": false
   },
   "inir": {
     "appearance": {
@@ -1312,9 +1303,7 @@
         "enable": false,
         "threshold": 80
       },
-      "critical": 5,
       "full": 101,
-      "low": 20,
       "suspend": 3
     },
     "calendar": {
@@ -2783,6 +2772,7 @@
     "workspaceStyle": "dots"
   },
   "notifications": {
+    "critical_bypass_dnd": true,
     "notification_position": "Right",
     "popup_window_margins": 0,
     "show_images": false
@@ -2790,99 +2780,13 @@
   "obi": {},
   "osdOpacity": 1,
   "osdRadius": 0,
-  "phone": {
-    "alarm": {
-      "clockApps": [],
-      "enabled": true,
-      "ignorePackages": [],
-      "pollMinutes": 10
-    },
-    "contacts": {
-      "enabled": true,
-      "hideUnnamed": true
-    },
-    "desktopNotifications": true,
-    "enabled": false,
-    "microphone": {
-      "enabled": false,
-      "micGain": 100,
-      "monitor": false,
-      "setDefault": false
-    },
-    "scrcpy": {
-      "appMode": {
-        "autoUnlock": true,
-        "displayDpi": 240,
-        "displayHeight": 960,
-        "displayWidth": 1280,
-        "flexDisplay": false,
-        "onSessionEnd": "home",
-        "showAppIcons": true
-      },
-      "audio": true,
-      "autoResume": true,
-      "autoWirelessIp": true,
-      "clipboardSync": true,
-      "keyboardMode": "uhid",
-      "maxFps": 60,
-      "maxSize": 0,
-      "pinAdbPort": false,
-      "recording": {
-        "folder": ""
-      },
-      "showTouches": false,
-      "stayAwake": true,
-      "turnScreenOff": false,
-      "useWireless": false,
-      "videoBitRate": "8M",
-      "wirelessIp": "",
-      "wirelessPort": 5555
-    },
-    "webcam": {
-      "cameraFacing": "back",
-      "fps": 30,
-      "height": 720,
-      "videoDevice": "",
-      "width": 1280
-    }
-  },
   "python": {
     "bar": {
       "workspacesStyle": "pacman"
     },
-    "dock": {
-      "apps": [],
-      "autohide": false,
-      "autohideTimeout": 1000,
-      "cascadeScale": false,
-      "editing": false,
-      "elementSize": 44,
-      "enableScrolling": false,
-      "enabled": true,
-      "exclusive": false,
-      "floating": false,
-      "hoverScale": 120,
-      "onTop": true,
-      "opacity": 100,
-      "overrideBoundsCorrection": false,
-      "position": "bottom",
-      "smartAutohide": true,
-      "visibleElements": 7
-    },
     "general": {
-      "avatarPath": "/var/lib/AccountsService/icons/amogusmc",
+      "avatarPath": "/home/amogusmc/Загрузки/bCJgRwftmQyYYWf-jjQ9iKNTkYVMwF69E5jCSw8_J0Yw7ALi3wrSjXL4L56vjS0c4WDzfnHztNs2jTF4FjSqLViUNSXZDQ.jpg",
       "language": "ru",
-      "location": {
-        "city": "Moscow",
-        "country_code": "RU",
-        "country_name": "Russian Federation",
-        "latitude": 55.75583,
-        "longitude": 37.61778,
-        "region": "Moskva",
-        "source": "manual",
-        "timezone": "Europe/Moscow",
-        "updated_at": 1797699654
-      },
       "muteSfx": false,
       "quickactions": false,
       "screenshotCaptureOnRelease": false,
@@ -2893,7 +2797,7 @@
     },
     "launcher": {
       "itemCount": 6,
-      "position": "top",
+      "position": "center",
       "smartRanking": true,
       "terminalCommand": "kitty -e",
       "width": 600
@@ -2944,7 +2848,6 @@
   },
   "qsbar": {
     "aiTools": "claude,codex,opencode",
-    "audioBoost": false,
     "barAnim": 4,
     "barAutoHide": false,
     "barBorderEnabled": false,
@@ -3030,52 +2933,7 @@
   },
   "screenShader": "",
   "showJapaneseGloss": true,
-  "sounds": {
-    "enabled": true,
-    "events": {
-      "battery-full": {
-        "enabled": true,
-        "file": ""
-      },
-      "battery-low": {
-        "enabled": true,
-        "file": ""
-      },
-      "device-added": {
-        "enabled": false,
-        "file": ""
-      },
-      "device-removed": {
-        "enabled": false,
-        "file": ""
-      },
-      "notification": {
-        "enabled": true,
-        "file": ""
-      },
-      "notification-critical": {
-        "enabled": true,
-        "file": ""
-      },
-      "power-plug": {
-        "enabled": true,
-        "file": ""
-      },
-      "power-unplug": {
-        "enabled": true,
-        "file": ""
-      },
-      "shutter": {
-        "enabled": true,
-        "file": ""
-      },
-      "volume-change": {
-        "enabled": true,
-        "file": ""
-      }
-    },
-    "volume": 100
-  },
+  "subshell": "kairos",
   "theme": {
     "attributes": {
       "font": {
@@ -3090,53 +2948,56 @@
       },
       "window_opacity": 1
     },
-    "matugen": {
-      "contrast": 0,
-      "mode": "Dark",
-      "preference": "Darkness",
-      "scheme_type": "Expressive"
+    "colours": "wallpaper",
+    "contrast": "standard",
+    "design": "lithic",
+    "effects": {
+      "glass": true,
+      "shadows": true
     },
     "motion": {
       "reduce": false,
       "scale": 1
     },
-    "theme": "Everforest Dark Medium"
+    "subshellDesign": "system",
+    "theme": "Gruvbox Dark Medium",
+    "tint": "off"
   },
   "themePalette": {
-    "background": "#232A2E",
-    "error": "#E67E80",
-    "errorContainer": "#514045",
-    "inverseOnSurface": "#232A2E",
-    "inverseSurface": "#D3C6AA",
-    "onBackground": "#D3C6AA",
-    "onError": "#232A2E",
-    "onErrorContainer": "#E67E80",
-    "onPrimary": "#232A2E",
-    "onPrimaryContainer": "#A7C080",
-    "onSecondary": "#232A2E",
-    "onSecondaryContainer": "#7FBBB3",
-    "onSurface": "#D3C6AA",
-    "onSurfaceVariant": "#9DA9A0",
-    "onTertiary": "#232A2E",
-    "onTertiaryContainer": "#83C092",
-    "outline": "#7A8478",
-    "outlineVariant": "#3D484D",
-    "primary": "#A7C080",
-    "primaryContainer": "#425047",
-    "scrim": "#232A2E",
-    "secondary": "#7FBBB3",
-    "secondaryContainer": "#3A515D",
-    "shadow": "#232A2E",
-    "surface": "#232A2E",
-    "surfaceContainer": "#343F44",
-    "surfaceContainerHigh": "#3D484D",
-    "surfaceContainerHighest": "#475258",
-    "surfaceContainerLow": "#2D353B",
-    "surfaceContainerLowest": "#232A2E",
-    "surfaceTint": "#7FBBB3",
-    "surfaceVariant": "#343F44",
-    "tertiary": "#83C092",
-    "tertiaryContainer": "#425047"
+    "background": "#282828",
+    "error": "#FB4934",
+    "errorContainer": "#504945",
+    "inverseOnSurface": "#282828",
+    "inverseSurface": "#EBDBB2",
+    "onBackground": "#EBDBB2",
+    "onError": "#282828",
+    "onErrorContainer": "#FB4934",
+    "onPrimary": "#282828",
+    "onPrimaryContainer": "#83A598",
+    "onSecondary": "#282828",
+    "onSecondaryContainer": "#B8BB26",
+    "onSurface": "#EBDBB2",
+    "onSurfaceVariant": "#D5C4A1",
+    "onTertiary": "#282828",
+    "onTertiaryContainer": "#8EC07C",
+    "outline": "#928374",
+    "outlineVariant": "#504945",
+    "primary": "#83A598",
+    "primaryContainer": "#504945",
+    "scrim": "#282828",
+    "secondary": "#B8BB26",
+    "secondaryContainer": "#504945",
+    "shadow": "#282828",
+    "surface": "#282828",
+    "surfaceContainer": "#504945",
+    "surfaceContainerHigh": "#665C54",
+    "surfaceContainerHighest": "#7C6F64",
+    "surfaceContainerLow": "#3C3836",
+    "surfaceContainerLowest": "#282828",
+    "surfaceTint": "#83A598",
+    "surfaceVariant": "#3C3836",
+    "tertiary": "#8EC07C",
+    "tertiaryContainer": "#504945"
   },
   "wallpaper": {
     "content_fit": "Cover",

@@ -23,9 +23,6 @@
   "launch": {
     "animation": "rise"
   },
-  "matugen": {
-    "mode": "dark"
-  },
   "motion": {
     "filterSwapSpeed": "fast"
   },
@@ -39,6 +36,7 @@
   "transition": {
     "durationMs": 900,
     "enabled": true,
+    "family": "random",
     "shader": "random"
   },
   "wallpaperMute": true,
