@@ -690,7 +690,24 @@
   "dayprogressStyle": "ring",
   "dayprogressX": 80,
   "dayprogressY": 260,
-  "monitors": {},
+  "minecraftClockAnchor": "free",
+  "minecraftClockEnabled": true,
+  "minecraftClockLocked": false,
+  "minecraftClockScale": 1,
+  "minecraftClockSize": "seconds",
+  "minecraftClockX": 752,
+  "minecraftClockY": 192,
+  "monitors": {
+    "eDP-1": {
+      "minecraftClockAnchor": "free",
+      "minecraftClockEnabled": true,
+      "minecraftClockLocked": false,
+      "minecraftClockScale": 1,
+      "minecraftClockSize": "seconds",
+      "minecraftClockX": 752,
+      "minecraftClockY": 192
+    }
+  },
   "musicAnchor": "bottom-left",
   "musicApp": "",
   "musicColor": "",

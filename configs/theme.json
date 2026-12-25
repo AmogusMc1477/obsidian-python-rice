@@ -1,5 +1,5 @@
 {
-  "followWallpaper": false,
+  "followWallpaper": true,
   "scheme": "mono",
   "themeApps": true
 }

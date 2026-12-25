@@ -5,8 +5,7 @@
   "author": "amogusmc",
   "createdWith": "2.1.0",
   "color": {
-    "mode": "fixed",
-    "palette": "palette.json",
+    "mode": "wallpaper",
     "themeApps": true
   },
   "assets": {
@@ -14,7 +13,7 @@
     "cursor": "Bibata-Modern-Classic",
     "fastfetch": "emblem.jpg",
     "fastfetchStyle": "fastfetch.jsonc",
-    "lock": "minecraft"
+    "lock": "terminal"
   },
   "look": {
     "decor": {},
@@ -333,6 +332,11 @@
       },
       "deckFrost": 0.45,
       "deckFrostEnabled": true,
+      "designs": {
+        "cheatsheet": "ryoku",
+        "lockscreen": "ryoku",
+        "polkit": "end-4-pc-polkit"
+      },
       "dock": {
         "autohide": false,
         "design": "ryoku",
@@ -3026,6 +3030,17 @@
       "osdRadius": 0,
       "python": {
         "bar": {
+          "batStyle": "classic",
+          "btStyle": "button",
+          "kbStyle": "button",
+          "mediaStyle": "classic",
+          "menuStyle": "button",
+          "sysmonStyle": "wave",
+          "timeStyle": "classic",
+          "trayStyle": "default",
+          "volStyle": "button",
+          "weatherStyle": "default",
+          "wifiStyle": "button",
           "workspacesStyle": "pacman"
         },
         "general": {
@@ -3061,6 +3076,7 @@
           "blurBackground": false,
           "blurStyle": "blur",
           "borderRadius": 8,
+          "christmasDecorations": false,
           "colors": {
             "base": "#000000",
             "blue": "#ffffff",
@@ -3204,44 +3220,8 @@
           "scale": 1
         },
         "subshellDesign": "system",
-        "theme": "Gruvbox Dark Medium",
+        "theme": "Wallpaper",
         "tint": "off"
-      },
-      "themePalette": {
-        "background": "#282828",
-        "error": "#FB4934",
-        "errorContainer": "#504945",
-        "inverseOnSurface": "#282828",
-        "inverseSurface": "#EBDBB2",
-        "onBackground": "#EBDBB2",
-        "onError": "#282828",
-        "onErrorContainer": "#FB4934",
-        "onPrimary": "#282828",
-        "onPrimaryContainer": "#83A598",
-        "onSecondary": "#282828",
-        "onSecondaryContainer": "#B8BB26",
-        "onSurface": "#EBDBB2",
-        "onSurfaceVariant": "#D5C4A1",
-        "onTertiary": "#282828",
-        "onTertiaryContainer": "#8EC07C",
-        "outline": "#928374",
-        "outlineVariant": "#504945",
-        "primary": "#83A598",
-        "primaryContainer": "#504945",
-        "scrim": "#282828",
-        "secondary": "#B8BB26",
-        "secondaryContainer": "#504945",
-        "shadow": "#282828",
-        "surface": "#282828",
-        "surfaceContainer": "#504945",
-        "surfaceContainerHigh": "#665C54",
-        "surfaceContainerHighest": "#7C6F64",
-        "surfaceContainerLow": "#3C3836",
-        "surfaceContainerLowest": "#282828",
-        "surfaceTint": "#83A598",
-        "surfaceVariant": "#3C3836",
-        "tertiary": "#8EC07C",
-        "tertiaryContainer": "#504945"
       },
       "wallpaper": {
         "content_fit": "Cover",
@@ -3254,31 +3234,58 @@
       }
     },
     "stage": {
-      "edge": 0.15,
+      "depth": {
+        "cut": {
+          "matting": false,
+          "model": "u2netp"
+        },
+        "edge": 0.15,
+        "front": [],
+        "shadow": 0,
+        "shadowAngle": 90
+      },
       "editGridSize": 16,
       "editGridSnap": true,
-      "front": [],
-      "motion": {
-        "amount": "normal",
-        "backdrop": 0,
-        "idle": "none",
-        "mouse": true,
-        "music": false,
-        "musicLevel": 0.6,
-        "range": 1,
-        "sensitivity": 1,
-        "speed": 1
+      "parallax": {
+        "cut": {
+          "matting": false,
+          "model": "u2netp"
+        },
+        "depthBackdrop": true,
+        "edge": 0.15,
+        "front": [],
+        "motion": {
+          "amount": "normal",
+          "backdrop": 0.5,
+          "idle": "none",
+          "mouse": true,
+          "music": false,
+          "musicLevel": 0.6,
+          "range": 1,
+          "sensitivity": 1,
+          "speed": 1
+        },
+        "shadow": 0,
+        "shadowAngle": 90
       },
-      "quality": "fine",
-      "shadow": 0,
-      "shadowAngle": 70
+      "spatial": {
+        "model": "small",
+        "motion": {
+          "amount": "normal",
+          "mouse": true,
+          "range": 1,
+          "sensitivity": 1
+        },
+        "shadowAngle": 90
+      },
+      "version": 3
     },
     "starship": {
       "layout": "lean",
       "palette": "fixed"
     },
     "theme": {
-      "followWallpaper": false,
+      "followWallpaper": true,
       "scheme": "mono",
       "themeApps": true
     },
@@ -4046,7 +4053,24 @@
       "dayprogressStyle": "ring",
       "dayprogressX": 80,
       "dayprogressY": 260,
-      "monitors": {},
+      "minecraftClockAnchor": "free",
+      "minecraftClockEnabled": true,
+      "minecraftClockLocked": false,
+      "minecraftClockScale": 1,
+      "minecraftClockSize": "seconds",
+      "minecraftClockX": 752,
+      "minecraftClockY": 192,
+      "monitors": {
+        "eDP-1": {
+          "minecraftClockAnchor": "free",
+          "minecraftClockEnabled": true,
+          "minecraftClockLocked": false,
+          "minecraftClockScale": 1,
+          "minecraftClockSize": "seconds",
+          "minecraftClockX": 752,
+          "minecraftClockY": 192
+        }
+      },
       "musicAnchor": "bottom-left",
       "musicApp": "",
       "musicColor": "",
